@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>高架站 · 义肢工坊</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;background:#171615;color:#e6d0a8;font:14px/1.6 "Microsoft YaHei",sans-serif}body{display:grid;place-items:center}
+main{position:relative;width:min(100vw,177.77778svh);aspect-ratio:16/9;isolation:isolate}canvas{display:block;width:100%;height:100%;image-rendering:pixelated;outline:0;touch-action:none}button{font:inherit;color:inherit;background:#302a24;border:1px solid #77634d;padding:.3em .9em;cursor:pointer}button:focus-visible{outline:2px solid #d5af71}#manual{position:absolute;right:1.5%;bottom:2.4%;opacity:.55;font-size:clamp(10px,.85vw,15px);padding:.18em .5em}#manual:hover{opacity:1}
+#notice{position:absolute;bottom:2.8%;left:50%;transform:translateX(-50%);padding:.24em .85em;color:#f1d4a0;background:#24201be8;border:1px solid #786547;font-size:clamp(10px,.94vw,15px);max-width:76%;text-align:center}
+#help,#loading{position:absolute;inset:0;display:grid;place-items:center;background:#121210c9}article{padding:1.4em 1.7em;background:#29251f;border:1px solid #87724f;max-width:90%;box-shadow:4px 4px #12110f99}article h1{margin:0;font-size:20px;color:#f5dba9}article p{margin:.5em 0}article .actions{margin-top:1em;display:flex;gap:.6em}#touch{display:none}#loading{background:#171615;text-align:center;padding:24px}[hidden]{display:none!important}
+@media(pointer:coarse){#touch{position:absolute;display:flex;gap:4px;bottom:1%;left:1%;user-select:none}#touch button{min-width:30px;touch-action:none;padding:.3em;background:#2b2522cb}#notice{bottom:10%}}
+</style></head><body><main><canvas id="view" width="640" height="360" tabindex="0" aria-label="高架站义肢工坊"></canvas>
+<button id="manual" title="H 或 Esc" aria-label="操作手册">?</button><span id="notice" role="status" hidden></span>
+<nav id="touch" aria-label="移动和互动"><button data-code="ArrowLeft">←</button><button data-code="ArrowRight">→</button><button data-code="ArrowUp">↑</button><button data-code="ArrowDown">↓</button><button data-code="Space">跳</button><button data-code="KeyE">互动</button></nav>
+<div id="help" hidden><article role="dialog" aria-labelledby="heading"><h1 id="heading">工坊送件</h1><p id="job"></p><p>← → 或 A D 移动　·　空格跳跃　·　Shift 快跑<br>↑ ↓ 或 W S 爬梯，在轿厢里选择上、下层<br>E 与附近的人或设备互动</p><div class="actions"><button id="resume">返回车站</button><button id="restart">重新开始</button></div></article></div>
+<div id="loading">正在点亮高架站…</div></main>
+<script>function report(detail){let n=document.getElementById('loading');n.hidden=false;n.textContent='原版渲染器启动失败。请使用随附的 Vulkan 启动器打开。 '+String(detail).slice(0,160)}addEventListener('error',e=>report(e.message));addEventListener('unhandledrejection',e=>report(e.reason));</script>
+<script type="module" src="./station.js"></script></body></html>

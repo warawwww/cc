@@ -1,0 +1,887 @@
+{
+  "version": 1,
+  "size": [
+    640,
+    360
+  ],
+  "scene": [
+    960,
+    540
+  ],
+  "start": [
+    0.429167,
+    0.551852
+  ],
+  "seed": 5971,
+  "tones": "local",
+  "source": {
+    "kind": "image"
+  },
+  "palette": {
+    "ramps": {
+      "sand": [
+        7758921,
+        11112814,
+        12427900,
+        13939068
+      ],
+      "iron": [
+        1973275,
+        3420202,
+        5588278,
+        8810324
+      ],
+      "enamel": [
+        5126448,
+        6899772,
+        8482909,
+        10586731
+      ],
+      "lamp": [
+        5521452,
+        8807234,
+        12949089,
+        16172414
+      ]
+    }
+  },
+  "planes": [
+    {
+      "name": "sky",
+      "depth": 1,
+      "parallax": 0.05,
+      "value": [
+        70,
+        83
+      ]
+    },
+    {
+      "name": "haze",
+      "depth": 0.87,
+      "parallax": 0.23,
+      "value": [
+        57,
+        78
+      ]
+    },
+    {
+      "name": "viaduct",
+      "depth": 0.67,
+      "parallax": 0.64,
+      "value": [
+        51,
+        73
+      ]
+    },
+    {
+      "name": "inner-city",
+      "depth": 0.45,
+      "parallax": 0.72,
+      "value": [
+        32,
+        66
+      ]
+    },
+    {
+      "name": "houses",
+      "depth": 0.23,
+      "parallax": 1,
+      "value": [
+        18,
+        56
+      ]
+    },
+    {
+      "name": "lift-well",
+      "depth": 0.11,
+      "parallax": 1,
+      "value": [
+        14,
+        47
+      ]
+    },
+    {
+      "name": "work-deck",
+      "depth": 0,
+      "parallax": 1,
+      "value": [
+        13,
+        78
+      ]
+    },
+    {
+      "name": "enclosure",
+      "depth": -0.3,
+      "parallax": 1,
+      "value": [
+        9,
+        28
+      ]
+    },
+    {
+      "name": "near-rail",
+      "depth": -0.14,
+      "parallax": 1,
+      "value": [
+        16,
+        47
+      ]
+    }
+  ],
+  "shapes": [
+    {
+      "id": "air",
+      "plane": "sky",
+      "role": "mass",
+      "shape": {
+        "box": [
+          0.0,
+          0.0,
+          1.0,
+          1.0
+        ]
+      },
+      "form": {
+        "kind": "flat"
+      },
+      "material": {
+        "ramp": "sand",
+        "body": 2,
+        "cast": "form"
+      },
+      "tone": 12427900
+    },
+    {
+      "id": "far-roofs",
+      "plane": "haze",
+      "role": "mass",
+      "shape": {
+        "box": [
+          0.57396,
+          0.09074,
+          0.07083,
+          0.58333
+        ]
+      },
+      "form": {
+        "kind": "relief"
+      },
+      "material": {
+        "ramp": "sand",
+        "body": 2,
+        "cast": "form"
+      },
+      "tone": 12427900
+    },
+    {
+      "id": "overpass",
+      "plane": "viaduct",
+      "role": "mass",
+      "shape": {
+        "box": [
+          0.0,
+          0.17778,
+          1.0,
+          0.05556
+        ]
+      },
+      "form": {
+        "kind": "plane"
+      },
+      "material": {
+        "ramp": "sand",
+        "body": 2,
+        "cast": "form"
+      },
+      "tone": 12427900
+    },
+    {
+      "id": "train",
+      "plane": "viaduct",
+      "role": "mass",
+      "shape": {
+        "box": [
+          0.5625,
+          0.12593,
+          0.39375,
+          0.05
+        ]
+      },
+      "form": {
+        "kind": "round"
+      },
+      "material": {
+        "ramp": "sand",
+        "body": 2,
+        "cast": "form"
+      },
+      "tone": 12427900
+    },
+    {
+      "id": "middle-block",
+      "plane": "inner-city",
+      "role": "mass",
+      "shape": {
+        "box": [
+          0.36562,
+          0.11852,
+          0.10312,
+          0.35926
+        ]
+      },
+      "form": {
+        "kind": "plane"
+      },
+      "material": {
+        "ramp": "iron",
+        "body": 2,
+        "cast": "form"
+      },
+      "tone": 5588278
+    },
+    {
+      "id": "left-houses",
+      "plane": "houses",
+      "role": "mass",
+      "shape": {
+        "box": [
+          0.04688,
+          0.11852,
+          0.20208,
+          0.20741
+        ]
+      },
+      "form": {
+        "kind": "plane"
+      },
+      "material": {
+        "ramp": "iron",
+        "body": 2,
+        "cast": "form"
+      },
+      "tone": 5588278
+    },
+    {
+      "id": "east-hut",
+      "plane": "houses",
+      "role": "mass",
+      "shape": {
+        "box": [
+          0.76771,
+          0.30556,
+          0.10625,
+          0.11111
+        ]
+      },
+      "form": {
+        "kind": "plane"
+      },
+      "material": {
+        "ramp": "iron",
+        "body": 2,
+        "cast": "form"
+      },
+      "tone": 5588278
+    },
+    {
+      "id": "lower-shops",
+      "plane": "houses",
+      "role": "mass",
+      "shape": {
+        "box": [
+          0.77187,
+          0.67037,
+          0.16458,
+          0.18148
+        ]
+      },
+      "form": {
+        "kind": "plane"
+      },
+      "material": {
+        "ramp": "iron",
+        "body": 2,
+        "cast": "form"
+      },
+      "tone": 5588278
+    },
+    {
+      "id": "shaft",
+      "plane": "lift-well",
+      "role": "mass",
+      "shape": {
+        "box": [
+          0.46875,
+          0.26481,
+          0.0625,
+          0.73519
+        ]
+      },
+      "form": {
+        "kind": "plane"
+      },
+      "material": {
+        "ramp": "iron",
+        "body": 2,
+        "cast": "form"
+      },
+      "tone": 5588278
+    },
+    {
+      "id": "upper-deck",
+      "plane": "work-deck",
+      "role": "mass",
+      "shape": {
+        "box": [
+          0.04271,
+          0.32593,
+          0.35625,
+          0.01667
+        ]
+      },
+      "form": {
+        "kind": "relief"
+      },
+      "material": {
+        "ramp": "iron",
+        "body": 2,
+        "cast": "form"
+      },
+      "tone": 5588278
+    },
+    {
+      "id": "middle-deck",
+      "plane": "work-deck",
+      "role": "mass",
+      "shape": {
+        "box": [
+          0.0,
+          0.65185,
+          1.0,
+          0.02037
+        ]
+      },
+      "form": {
+        "kind": "relief"
+      },
+      "material": {
+        "ramp": "iron",
+        "body": 2,
+        "cast": "form"
+      },
+      "tone": 5588278
+    },
+    {
+      "id": "workshop",
+      "plane": "work-deck",
+      "role": "mass",
+      "shape": {
+        "box": [
+          0.16146,
+          0.50926,
+          0.28542,
+          0.1463
+        ]
+      },
+      "form": {
+        "kind": "round"
+      },
+      "material": {
+        "ramp": "enamel",
+        "body": 2,
+        "cast": "form"
+      },
+      "tone": 8482909
+    },
+    {
+      "id": "hatch",
+      "plane": "work-deck",
+      "role": "opening",
+      "shape": {
+        "box": [
+          0.22708,
+          0.5537,
+          0.075,
+          0.05556
+        ]
+      },
+      "form": {
+        "kind": "plane"
+      },
+      "material": {
+        "ramp": "lamp",
+        "body": 2,
+        "cast": "none"
+      },
+      "tone": 12949089
+    },
+    {
+      "id": "hoist-car",
+      "plane": "lift-well",
+      "role": "mass",
+      "shape": {
+        "box": [
+          0.47396,
+          0.53148,
+          0.05208,
+          0.12778
+        ]
+      },
+      "form": {
+        "kind": "plane"
+      },
+      "material": {
+        "ramp": "iron",
+        "body": 2,
+        "cast": "form"
+      },
+      "tone": 5588278
+    },
+    {
+      "id": "portal",
+      "plane": "enclosure",
+      "role": "mass",
+      "shape": {
+        "box": [
+          0.0,
+          0.0,
+          0.52396,
+          0.08333
+        ]
+      },
+      "form": {
+        "kind": "relief"
+      },
+      "material": {
+        "ramp": "iron",
+        "body": 2,
+        "cast": "form"
+      },
+      "tone": 5588278
+    },
+    {
+      "id": "east-tower",
+      "plane": "inner-city",
+      "role": "mass",
+      "shape": {
+        "box": [
+          0.83542,
+          0.07407,
+          0.13333,
+          0.61111
+        ]
+      },
+      "form": {
+        "kind": "plane"
+      },
+      "material": {
+        "ramp": "iron",
+        "body": 2,
+        "cast": "form"
+      },
+      "tone": 5588278
+    },
+    {
+      "id": "elevated-pier",
+      "plane": "viaduct",
+      "role": "mass",
+      "shape": {
+        "box": [
+          0.60313,
+          0.22037,
+          0.0125,
+          0.50926
+        ]
+      },
+      "form": {
+        "kind": "plane"
+      },
+      "material": {
+        "ramp": "sand",
+        "body": 2,
+        "cast": "form"
+      },
+      "tone": 12427900
+    },
+    {
+      "id": "east-pier",
+      "plane": "viaduct",
+      "role": "mass",
+      "shape": {
+        "box": [
+          0.74687,
+          0.22037,
+          0.0125,
+          0.50926
+        ]
+      },
+      "form": {
+        "kind": "plane"
+      },
+      "material": {
+        "ramp": "sand",
+        "body": 2,
+        "cast": "form"
+      },
+      "tone": 12427900
+    },
+    {
+      "id": "crane-block",
+      "plane": "haze",
+      "role": "mass",
+      "shape": {
+        "box": [
+          0.67708,
+          0.26852,
+          0.12812,
+          0.58333
+        ]
+      },
+      "form": {
+        "kind": "relief"
+      },
+      "material": {
+        "ramp": "sand",
+        "body": 2,
+        "cast": "form"
+      },
+      "tone": 12427900
+    },
+    {
+      "id": "west-roofs",
+      "plane": "haze",
+      "role": "mass",
+      "shape": {
+        "box": [
+          0.25521,
+          0.13519,
+          0.10938,
+          0.69444
+        ]
+      },
+      "form": {
+        "kind": "relief"
+      },
+      "material": {
+        "ramp": "sand",
+        "body": 2,
+        "cast": "form"
+      },
+      "tone": 12427900
+    },
+    {
+      "id": "central-roofs",
+      "plane": "haze",
+      "role": "mass",
+      "shape": {
+        "box": [
+          0.62813,
+          0.43519,
+          0.05937,
+          0.54074
+        ]
+      },
+      "form": {
+        "kind": "relief"
+      },
+      "material": {
+        "ramp": "sand",
+        "body": 2,
+        "cast": "form"
+      },
+      "tone": 12427900
+    },
+    {
+      "id": "west-jamb",
+      "plane": "enclosure",
+      "role": "mass",
+      "shape": {
+        "outline": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.54896,
+            0.0
+          ],
+          [
+            0.52708,
+            0.08889
+          ],
+          [
+            0.53021,
+            0.26111
+          ],
+          [
+            0.46979,
+            0.26296
+          ],
+          [
+            0.46458,
+            0.12407
+          ],
+          [
+            0.42812,
+            0.09444
+          ],
+          [
+            0.18438,
+            0.09074
+          ],
+          [
+            0.08021,
+            0.13519
+          ],
+          [
+            0.04583,
+            0.23519
+          ],
+          [
+            0.04583,
+            0.51111
+          ],
+          [
+            0.0,
+            0.52222
+          ]
+        ]
+      },
+      "form": {
+        "kind": "relief"
+      },
+      "material": {
+        "ramp": "iron",
+        "body": 2,
+        "cast": "form"
+      },
+      "tone": 5588278
+    },
+    {
+      "id": "east-jamb",
+      "plane": "enclosure",
+      "role": "mass",
+      "shape": {
+        "outline": [
+          [
+            0.86146,
+            0.0
+          ],
+          [
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.52222
+          ],
+          [
+            0.95417,
+            0.52222
+          ],
+          [
+            0.94583,
+            0.20556
+          ],
+          [
+            0.90208,
+            0.14444
+          ],
+          [
+            0.86875,
+            0.13148
+          ],
+          [
+            0.83854,
+            0.06296
+          ]
+        ]
+      },
+      "form": {
+        "kind": "relief"
+      },
+      "material": {
+        "ramp": "iron",
+        "body": 2,
+        "cast": "form"
+      },
+      "tone": 5588278
+    },
+    {
+      "id": "west-foundation",
+      "plane": "enclosure",
+      "role": "mass",
+      "shape": {
+        "outline": [
+          [
+            0.0,
+            0.68704
+          ],
+          [
+            0.05,
+            0.68519
+          ],
+          [
+            0.05417,
+            0.82407
+          ],
+          [
+            0.08646,
+            0.89074
+          ],
+          [
+            0.30833,
+            0.92963
+          ],
+          [
+            0.45833,
+            0.96111
+          ],
+          [
+            0.45833,
+            1.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "form": {
+        "kind": "relief"
+      },
+      "material": {
+        "ramp": "iron",
+        "body": 2,
+        "cast": "form"
+      },
+      "tone": 5588278
+    },
+    {
+      "id": "middle-front-rail",
+      "plane": "near-rail",
+      "role": "accent",
+      "shape": {
+        "box": [
+          0.649,
+          0.622,
+          0.084,
+          0.035
+        ]
+      },
+      "form": {
+        "kind": "relief"
+      },
+      "material": {
+        "ramp": "iron",
+        "body": 2,
+        "cast": "form"
+      },
+      "tone": 7428928
+    }
+  ],
+  "light": {
+    "key": {
+      "azimuth": 38,
+      "elevation": 31,
+      "behind": true,
+      "color": 16767903,
+      "intensity": 0.8
+    },
+    "fill": {
+      "near": 0.47,
+      "far": 0.65
+    },
+    "haze": {
+      "color": 13940099,
+      "from": 0.05,
+      "to": 0.3
+    },
+    "lamps": [
+      {
+        "x": 0.2604166666666667,
+        "y": 0.5648148148148148,
+        "plane": "work-deck",
+        "color": 16762233,
+        "radius": 0.05185185185185185
+      }
+    ],
+    "mirrors": []
+  },
+  "motion": [
+    {
+      "shape": "train",
+      "op": "move",
+      "period": 86.087,
+      "amp": 0.95
+    },
+    {
+      "shape": "hoist-car",
+      "op": "move",
+      "amp": 0.24,
+      "period": 4.86
+    }
+  ],
+  "regions": [
+    {
+      "name": "train",
+      "shape": "train",
+      "box": [
+        0.56354,
+        0.12593,
+        0.26979,
+        0.05
+      ]
+    },
+    {
+      "name": "open sky",
+      "shape": "air",
+      "box": [
+        0.65104,
+        0.01667,
+        0.09583,
+        0.09074
+      ]
+    },
+    {
+      "name": "workshop",
+      "shape": "workshop",
+      "box": [
+        0.16146,
+        0.51111,
+        0.28437,
+        0.14259
+      ]
+    },
+    {
+      "name": "bench",
+      "shape": "hatch",
+      "box": [
+        0.22708,
+        0.55556,
+        0.075,
+        0.05185
+      ]
+    },
+    {
+      "name": "shaft",
+      "shape": "shaft",
+      "box": [
+        0.46979,
+        0.27963,
+        0.06042,
+        0.23704
+      ]
+    },
+    {
+      "name": "upper hut",
+      "shape": "east-hut",
+      "box": [
+        0.76875,
+        0.31111,
+        0.10312,
+        0.1
+      ]
+    }
+  ]
+}
