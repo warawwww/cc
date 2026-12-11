@@ -1,0 +1,7 @@
+ROOM S5 — SCRAPYARD. Ultra-wide room, about 4.5 screens wide and 1.5 screens tall; the player is about 3.5 percent of frame height.
+
+An open scrapyard beneath the elevated viaduct. The ground is an undulating side-profile landscape of stacked scrapped railcars, crushed car bodies, discarded cyber-prosthetic limbs and robot parts, forming stepped walkable ledges with clear rims. A hydraulic compactor press stands as a raised platform. Background: a giant magnetic crane arm with a hanging electromagnet in silhouette, mountains of scrap fading into amber haze, and the underside of the viaduct deck with huge concrete piers.
+
+Enemies: two hovering dismantler drones with small cutting arms and amber sensor lights, and a lumbering golem assembled from scrap metal and old prosthetics.
+
+Exits: at the upper left, a hole in the ceiling where the player drops in. At the left end, a broken steel footbridge hangs raised from a heavy lever and chains — it can be kicked down to reconnect to the railcar district. At the right end, a heavy riveted gate with two red warning beacons, the entrance to a boss arena inside a colossal concrete viaduct pier. The protagonist has just landed on a scrap ledge near the left.

@@ -1,0 +1,8 @@
+ROOM S3 — ABANDONED METRO STATION. Tall room, about 2.5 screens wide and 3 screens tall; the player is about 2.2 percent of frame height.
+
+A three-level abandoned underground subway station seen in flat side elevation, stacked vertically.
+Bottom level: the rusted track bed with a half-length stopped commuter train car in perfect side profile, its doors open and interior faintly lit by warm light (it will become a fast-travel point).
+Middle level: the long platform rim with cracked tiled walls, faded station name boards, a dead arrival display board with a few broken pixels lit, and an old ticket booth converted into a small resting nook with a bench and a glowing amber charging post (the save point). A hooded wandering merchant with a huge backpack of scavenged goods sits beside it. Half the platform lamps are dead.
+Top level: a ventilation mezzanine of steel grating, ductwork and big slow fans, with a vertical ladder rising to a dark opening at the top-right edge.
+
+Vertical ladders connect the three levels. Exits: an opening at the top-right edge (exit right, toward the shanty rooftops) and a hatch in the floor at the bottom-right leading down to the drain. Muffled, warm, quiet — this is a safe hub, no enemies. The protagonist stands on the platform near the save bench.

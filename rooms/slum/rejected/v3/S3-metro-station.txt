@@ -1,0 +1,12 @@
+ROOM S3 — ABANDONED METRO STATION. The room is 2.5 screens wide and 3 screens tall; frame it as 4:5. Fully UNDERGROUND: no sky, no outdoor haze, no distant city; the only distance is dim tunnel darkness and dust in lamp light.
+
+PIXEL DENSITY: identical to the attached images — very small, fine pixels and dense detail; NOT chunky, NOT low-resolution, NOT a cute diorama. The protagonist is tiny, about 2 percent of frame height, half as tall as a doorway, exactly as small as in the attached images.
+
+CAMERA, repeated because it matters most here: a pure side-on elevation of a cut-away section through the station. The floors of the three levels are seen exactly edge-on as thin horizontal lines with a dark fascia below — you never see any floor surface, no floor tiles, no top of the grating, no top of the train roof, no tracks receding into depth. Tiles appear ONLY on the vertical back walls. The track bed is a flat horizontal band with rails seen from the side as two thin lines.
+
+A three-level abandoned subway station, stacked vertically:
+Bottom level: the rusted track bed, with a half-length stopped commuter train car in perfect side profile, its doors open and the interior faintly lit warm (a future fast-travel point). The track runs into flat black rectangular tunnel openings at both sides.
+Middle level: the long platform with cracked tiled back walls, faded station boards bearing only abstract glyph shapes (no letters), a dead arrival board showing only rows of dim dots, and an old ticket booth converted into a small resting nook with a bench and a glowing amber charging post (the save point). A hooded wandering merchant with a huge backpack of scavenged goods sits on the bench. Half the platform lamps are dead.
+Top level: an enclosed ventilation mezzanine of steel grating seen edge-on, ductwork and big slow wall fans, lit by two caged lamps and one thin vertical shaft of amber light from a grate in the ceiling.
+
+Vertical ladders connect the three levels. Exits: a square opening at the top-right edge on the mezzanine level (exit right, toward the shanty rooftops) and a dark hole in the bottom-right corner of the track level leading down to the drain. Muffled, warm, quiet — a safe hub, no enemies. The protagonist stands on the platform near the save post.

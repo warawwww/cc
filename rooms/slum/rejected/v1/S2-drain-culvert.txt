@@ -1,0 +1,9 @@
+ROOM S2 — DRAIN CULVERT. Ultra-wide room, about 4.5 screens wide and 1.5 screens tall; the player is about 3.5 percent of frame height.
+
+An underground concrete storm-drain culvert running beneath the slum. Two walkable levels: an upper riveted steel maintenance catwalk running along the back wall, and a lower dried-out channel floor of cracked silt with old sludge stains, joined by vertical ladders. Massive horizontal drainage pipes and a small pump station with wheel valves and pressure gauges in the background; rusted iron grates in the ceiling let thin shafts of warm amber light fall from the slum above. Darker and more enclosed than the first room, lit by that leaking light and a few caged work lamps, but in exactly the same palette family.
+
+At the middle of the room, a round, heavy blast door set into the culvert wall with a dim green hacking terminal beside it. Through a small reinforced window next to the door, the player can glimpse a tiny glass display case inside a closet, glowing faint magenta — a mysterious device, the only magenta light in the scene.
+
+Enemies: a pack of small scavenger rats and a boxy cleaner robot with a single amber eye patrolling the lower channel.
+
+Exits: at the far left end, a vertical ladder climbs up into a dark shaft in the ceiling (exit up). At the right end, the upper catwalk leads through an opening toward the brighter railcar district (exit right). The protagonist stands on the upper catwalk near the right side.

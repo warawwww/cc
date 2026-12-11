@@ -1,0 +1,9 @@
+ROOM S6 — VIADUCT PIER SHAFT (BOSS + VERTICAL CLIMB). Very tall room, about 2 screens wide and 6.5 screens tall; show the whole height in this portrait frame; the player is about 1.2 percent of frame height (tiny).
+
+A very tall vertical shaft running up the side of a colossal, cracked concrete viaduct pier with exposed rebar.
+Bottom quarter: an enclosed boss arena floor littered with scrap, where a huge "scavenger mother-machine" looms — a multi-armed crane robot assembled from scrap, hooks, chains and a rusted operator cab, with one large amber eye-lamp. The tiny protagonist faces it.
+Middle and upper parts: external scaffolding fragments, broken maintenance ladders that end far out of reach, hanging chains, and a vertical zigzag chain of small hovering maintenance drones with faint amber lights spaced upward through the empty air (the player will strike a drone and blink to it, one after another).
+Top: the underside of the viaduct deck, with a dark freight tunnel mouth opening at the top (exit up).
+Through the gaps beside the pier: distant pale city towers in amber haze and a train crossing in perfect horizontal side profile high up.
+
+Exit at the bottom-left edge: the gate from the scrapyard. Keep the strict flat side elevation; the pier reads as a vertical wall face, not a 3D column.

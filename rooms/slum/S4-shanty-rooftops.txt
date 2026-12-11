@@ -1,0 +1,9 @@
+ROOM S4 — SHANTY ROOFTOPS. Ultra-wide room, about 5 screens wide and 1.5 screens tall; the player is about 3.2 percent of frame height.
+
+A long horizontal traverse across stacked shanty rooftops high above the slum streets, in the same amber late-afternoon haze as the first room. Irregular corrugated-iron roofs at many different heights (seen strictly from the side, as thin roof rims over deep dark facades), patched canvas awnings, laundry lines strung between buildings that the player can stand on, rooftop water tanks on legs, satellite dishes, small solar panels, antennas and sagging cable bundles. Vertical ladders link roof levels; wide gaps of empty haze between some buildings demand jumps.
+
+In the middle background, the outer steel lattice of a tall public elevator shaft rises behind the roofs (the same lift seen in the first room). Far background: pale silhouettes of the elevated rail viaduct with a train in perfect horizontal side profile, and distant city towers dissolving into haze.
+
+Enemies: a scavenger sniper crouched on a water tank with a long rifle, and a lean mechanical guard dog on a lower roof.
+
+Exits: at the left end, an opening from a dark ventilation mezzanine (entry). At the far right end, a collapsed roof section with a dark hole that drops down out of frame (one-way drop). The protagonist is mid-run on the left third of the rooftops.
