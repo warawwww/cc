@@ -1,0 +1,2 @@
+CHANGES FOR S4, SHANTY ROOFTOPS: Keep the protagonist exactly as he is in image 1. Re-render every building, roof rim, awning, water tank, elevator lattice, viaduct and train as crisp pixel art in image 2's block size.
+If there is a lighter or blockier rectangular patch around the protagonist in image 1, remove it: the scene behind him continues seamlessly.

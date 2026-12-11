@@ -1,0 +1,12 @@
+Image 1 is a frame of our original 2D pixel-art side-scrolling cyberpunk metroidvania. REPAINT IMAGE 1 INTO A DIFFERENT ROOM of the same game, as an edit of image 1.
+
+KEEP FROM IMAGE 1, EXACTLY:
+- The camera distance and the framing size: the output covers exactly the same area of the world as image 1, at exactly the same scale. Do not zoom in, do not zoom out.
+- The pixel-block size: every art pixel is the same size as in image 1, and the image is built only from those same small square pixel blocks, with the same hand-placed pixel clusters, hard pixel edges and no smooth painterly gradients, no anti-aliased outlines, no vector-cartoon outlines.
+- The protagonist: the small dark hooded figure with the glowing eye stays exactly where he is, at exactly the same size and pose. Do not redraw him larger. He is the ruler for every door, ladder, railing and lamp.
+- The palette and light: the muted limited amber / sepia / rust / soot palette, the amber haze and the low-contrast layered depth.
+- The material language: weathered brick, rusted riveted steel trusses, corroded pipes, sagging thin cables, patched canvas, small warm caged lamps.
+
+REPLACE everything else: none of image 1's buildings, railcar shop, elevator layout or platforms may remain; build the new room described below so that it fills the whole frame. Remove the HUD in the top-left corner completely. No readable letters or numbers anywhere (abstract glyphs only), no UI, no captions, no border.
+
+CAMERA: pure side elevation, orthographic, horizontal, zero tilt, no vanishing point, no foreshortening anywhere including the far background. Walkable decks are thin horizontal rims over flat front fascias; never show a floor, roof or deck surface from above or below. Every walkable surface is perfectly horizontal: no slopes, ramps, steps or staircases; height changes are vertical ledges, vertical ladders or drops.
