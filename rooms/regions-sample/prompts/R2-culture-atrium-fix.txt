@@ -1,0 +1,6 @@
+This is a finished pixel-art game room. Keep the whole picture exactly as it is: composition, colours, light, decks, ladders, tanks, creature, protagonist, pixel grid. Change only these details:
+1. In the colossal tank remove the elliptical ring near the top and the stray black cable pieces crossing the glass there; the liquid and bubbles continue. The strict side view has no ellipses: the liquid surface is a straight horizontal line.
+2. This is an interior. In the pale depth behind the galleries remove the construction cranes, the city skyline silhouettes and any lettering; put more receding galleries with rows of small pale tanks, pipe bundles and columns there instead.
+3. The small tanks in the foreground pockets lose their paper labels; each holds a small pale organism instead (coral, coil, seed, fern-like).
+4. The wall panels are clean and intact: no cracks, no stains, no drips.
+5. The two big doors are cold white enamel again, catching the light.

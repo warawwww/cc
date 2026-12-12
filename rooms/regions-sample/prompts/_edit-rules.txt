@@ -1,0 +1,16 @@
+Image 1 is a room of our 2D side-scrolling cyberpunk metroidvania. Its level design is approved: keep every walkable deck, gap, ladder, shaft, catwalk, tunnel, door, shop and the dark outer mass at the same place and size, and keep the camera a strict flat side elevation. Image 2 is the finished benchmark room of the same game (colour-tinted). Repaint image 1 so that it reaches the craft of image 2. Today it is too flat, too empty in the depth and too evenly lit. Image 2 is a reference for technique only: do not copy its buildings, train or objects, and do not add its decay.
+
+1. DEPTH. Replace the plain vertical colour strips and empty haze behind the playable structures with real, complex background architecture, as dense as in image 2, in at least four planes, each plane lighter, lower in contrast and simpler than the one in front:
+ plane A, just behind the decks: house fronts and structures with balconies, outside stairs, doors, window frames, shutters, ducts, brackets, roof edges, hanging cables;
+ plane B: a row of irregular buildings with setbacks, water tanks, masts, small bridges between them;
+ plane C: the elevated line with piers and bracing, cranes, taller blocks;
+ plane D: pale silhouettes dissolving in haze.
+ Outlines of buildings interlock and overlap at different heights; leave irregular gaps of luminous haze between them so the silhouettes of decks and ladders read clearly.
+2. MATERIAL. No surface stays a flat fill. Every wall, deck, beam, tank and machine is modelled with five or six close shades in small irregular pixel clusters: panel seams, ribs, bolts, worn-smooth edges, reflections, recess shadows, stepped falloff of light. No dark contour lines around objects. Deck undersides show beams, brackets, pipes and cables; deck tops have a thin broken light edge.
+3. LIGHT. Low-key: about two thirds of the picture is dark and quiet, the near structures are the darkest, the far haze is the soft light source behind them. Lamps, windows and signs are small, bright accents that light only what is near them.
+4. Fine pixel grid as in image 2: cables, rails, antennae and window bars are one art pixel wide. Crisp pixels, no blur.
+
+The place stays inhabited and maintained: no rubble, moss, rust streaks, broken walls.
+The small dark hooded figure with the yellow eye is the protagonist and the only figure: keep him at the same spot, the same height and the same look. No enemies, people, robots or animals, no HUD, no caption. Signs carry invented glyphs or pictograms, no real letters or numbers.
+
+THIS ROOM:

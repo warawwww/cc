@@ -1,0 +1,14 @@
+Image 1 is a flat-colour LAYOUT SKETCH of a room in our original 2D side-scrolling cyberpunk metroidvania. Image 2 is another room from the same game, shown ONLY as a reference for pixel size, crispness and layered depth: do not copy its buildings, objects, colours or lighting.
+TURN IMAGE 1 INTO THE FINISHED ROOM. Keep its composition exactly: every floor, platform, gap, ladder, door, sign, shopfront and background mass stays where it is and at the size it has. Replace the flat rectangles with beautifully designed, fully detailed objects; none of the sketch's blank rectangles may remain blank.
+
+SCALE IS FIXED BY THE PROTAGONIST: the small dark hooded figure with the glowing yellow eye. Keep him exactly as in image 1: same position, same size, same look. The world is built for someone his height: doors are about one and a half times as tall as he is, counters reach his chest, railings his waist, a storey is more than twice his height. Do not shrink him, and do not fill the room with miniature furniture, tiny doors or tiny windows near him. Fewer, larger, well designed objects rather than lots of small clutter.
+
+CLEAN AND WELL KEPT: surfaces are smooth, intact, maintained and in use: lacquered metal, glass, polished panels, crisp edges, large calm areas of flat colour. The place is alive and prosperous, not a ruin. Walls and floors have plain, clean faces with only a few panel seams. Cables and pipes are few and neatly routed.
+
+PIXEL ART: true pixel art on one square pixel grid, hard-edged square blocks of the same size as in image 2 across the entire image including the far background; flat colour inside each block; short colour ramps of four or five shades; stair-stepped edges; light built from a few flat stepped bands. No gradients, no blur, no bloom, no painterly texture, no noise or speckle.
+LAYERS: at least five clearly separated depth layers: a few simple dark foreground shapes at the edges; the sharp playable layer with a bright rim line on every walkable edge; shopfronts or machinery directly behind; a simpler middle distance; pale or dim far silhouettes.
+
+CAMERA: flat side elevation, orthographic. Every floor, platform, awning, sign and counter is seen exactly edge-on or square-on; no top or bottom surfaces visible, nothing tilted, no vanishing point. All walkable surfaces are perfectly horizontal; no stairs or ramps.
+The protagonist is the only figure: no enemies, robots, drones, animals, crowds or other people. Signs use invented abstract glyphs and pictograms, never real letters, words or numbers. No HUD, no caption, no border.
+
+THE ROOM:
