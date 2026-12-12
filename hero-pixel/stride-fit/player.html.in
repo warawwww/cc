@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>主角 · 疾跑 · 肩腰调整</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#13141e;color:#eeeef8;font:14px system-ui,sans-serif}
+main{width:min(920px,96%);margin:4vh auto;padding:0 6px}
+header,nav,section{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header{justify-content:space-between;margin-bottom:13px}b{font-size:19px}
+small,output{font:13px ui-monospace,monospace;color:#c0c5df}
+.stage{position:relative;display:flex;align-items:center;justify-content:center;background:#514c60;min-height:240px;border-radius:9px;overflow:auto}
+.stage span{position:absolute;top:13px;left:24%;transform:translateX(-50%);color:white;font-size:13px;opacity:.77}
+.stage span:last-child{left:76%}
+canvas{image-rendering:pixelated;display:block;flex:none}
+nav{margin:14px 0}button,select{font:inherit;color:inherit;background:#252638;padding:7px 13px;border:1px solid #393950;border-radius:6px;cursor:pointer}
+button:hover,select:hover{background:#383851}
+#play{background:#b3bafb;color:#171628;min-width:72px;font-weight:bold}
+.ticks{display:grid;grid-template-columns:repeat(16,1fr);gap:3px}
+.ticks button{height:34px;position:relative;font-size:12px;padding:0;border:0;color:#c9c9da;border-radius:3px}
+.ticks button:after{content:'';position:absolute;bottom:0;left:0;right:0;background:var(--phase);height:4px}
+.ticks button.current{background:#ececff;color:#10112a;font-weight:700}
+section{margin:14px 0;color:#cacbdb;font-size:13px}
+i{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:6px}
+#step{margin-left:auto;color:#f4efec}#read{margin-left:auto}
+label{cursor:pointer}input{vertical-align:middle;accent-color:#a2aaf9}
+@media(max-width:540px){.ticks button{font-size:10px}.ticks{gap:1px}button,select{padding:6px 8px}#read{margin-left:0}main{margin-top:12px}}
+</style>
+<main>
+<header><b>主角 · 疾跑 · 肩腰调整</b><small>64 × 64　 /　30 FPS　 /　16 帧</small></header>
+<div class="stage" id="surface"><span id="leftName">调整前</span><canvas id="view" width="128" height="64"></canvas><span>调整后</span></div>
+<nav><select id="mode" aria-label="参考"><option value="0">上一版疾跑</option><option value="2">站立定稿</option></select><button id="play">暂停</button><button id="back" aria-label="上一帧">◀</button><button id="next" aria-label="下一帧">▶</button>
+<select aria-label="速度" id="speed"><option value="1">正常速度</option><option value=".5">半速</option><option value=".25">四分之一速</option></select>
+<select aria-label="倍率" id="zoom"><option value="0">适应窗口</option><option value="1">原尺寸</option><option value="2">2 倍</option><option value="4">4 倍</option><option value="6">6 倍</option></select>
+<select id="bg" aria-label="背景"><option value="#514c60">暮紫</option><option value="#24232c">暗色</option><option value="#777b8c">中灰</option><option value="#ccd0d8">亮色</option></select>
+<button id="flip">转向</button><output id="read"></output></nav>
+<div class="ticks" id="ticks"></div>
+<section><span><i style="background:#9aaaff"></i>近腿支撑</span><span><i style="background:#f4bca5"></i>远腿支撑</span><span><i style="background:#686782"></i>腾空</span><label><input type="checkbox" id="track">地面标尺</label><label><input type="checkbox" id="pin">固定头部位置</label><span id="step"></span></section>
+</main>
+<script>
+const meta=__META__, files=__FILES__, el=id=>document.getElementById(id),can=el('view'),ctx=can.getContext('2d');
+const pics=files.map(src=>{let img=new Image();img.src=src;return img});
+let play=true,k=0,dir=1,last=0,seconds=0;
+const prev=__OLD__,heads=__HEADS__;
+const speeds=el('speed')
+function size(){
+ const s=el('surface'), z=+el('zoom').value||Math.max(1,Math.min(7,Math.floor(s.clientWidth/128)))
+ can.style.width=128*z+'px';can.style.height=64*z+'px'
+ s.style.justifyContent=128*z>s.clientWidth?'start':'center'
+}
+function draw(){
+ const pose=meta.frames[k],bg=el('bg').value
+ el('surface').style.background=bg
+ ctx.clearRect(0,0,128,64);ctx.imageSmoothingEnabled=false
+ const mode=+el('mode').value,pin=el('pin').checked;
+ el('leftName').textContent=mode===2?'站立定稿':'调整前';
+ if(!pin){
+ ctx.fillStyle='#363344';ctx.fillRect(0,53,128,11);ctx.fillStyle='#938798';ctx.fillRect(0,53,128,1)
+ if(el('track').checked){ctx.fillStyle='#736f84';for(let x=-60;x<256;x+=16)ctx.fillRect(x-((dir*k*5)%16),55,4,1)}
+ }
+ for(let i=0;i<2;i++){
+   ctx.save();ctx.translate(i*64+(dir<0?64:0),0);ctx.scale(dir,1)
+   const old=prev[k];
+   const [x,y]=i?heads[k]:mode===2?[36,21]:old.head;
+   ctx.beginPath();ctx.rect(0,0,64,64);ctx.clip();
+   ctx.drawImage(pics[i?1:mode===2?0:2],...(i?pose.rect:mode===2?[0,0,64,64]:old.rect),pin?42-x:0,pin?21-y:0,64,64);ctx.restore()
+ }
+ el('read').textContent=String(k+1).padStart(2,'0')+' / 16'
+ el('step').textContent=({strike:'落地',load:'缓冲',pass:'支撑换步',push:'蹬地',toe:'脚尖离地前',flight:'腾空'})[pose.phase]
+ ;[...el('ticks').children].forEach((b,i)=>b.classList.toggle('current',i===k))
+}
+function toggle(value){play=value;el('play').textContent=play?'暂停':'播放';last=performance.now()}
+function seek(n){toggle(false);k=(n+16)%16;seconds=k/30;draw()}
+meta.frames.forEach((p,i)=>{let b=document.createElement('button');b.textContent=i+1;b.onclick=()=>seek(i);b.style.setProperty('--phase',p.grounded==='near'?'#9aaaff':p.grounded?'#f4bca5':'#686782');el('ticks').appendChild(b)})
+el('play').onclick=()=>toggle(!play);el('back').onclick=()=>seek(k-1);el('next').onclick=()=>seek(k+1)
+el('flip').onclick=()=>{dir*=-1;draw()}; el('zoom').onchange=size;el('mode').onchange=el('pin').onchange=el('bg').onchange=el('track').onchange=draw
+window.onresize=size;window.onkeydown=e=>{if(e.target.tagName==='SELECT')return;if(e.key==='ArrowLeft')seek(k-1);if(e.key==='ArrowRight')seek(k+1);if(e.code==='Space'){e.preventDefault();toggle(!play)}}
+function update(now){
+ if(play){
+
+  seconds+=Math.max(0,now-last)*Number(speeds.value)/1000;
+  const j=Math.floor(seconds*meta.fps)%16;
+  if(j!==k){k=j;draw()}
+ }
+ last=now;requestAnimationFrame(update)
+}
+Promise.all(pics.map(p=>p.decode())).then(()=>{size();draw();last=performance.now();requestAnimationFrame(update)})
+</script></html>
+
+
+
+
+
+

@@ -1,0 +1,258 @@
+{
+  "name": "run",
+  "fps": 24,
+  "loop": true,
+  "size": [
+    64,
+    64
+  ],
+  "columns": 5,
+  "rows": 4,
+  "anchor": [
+    34,
+    53
+  ],
+  "direction": "right",
+  "frames": [
+    {
+      "index": 0,
+      "sourceFrame": 66,
+      "rect": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "phase": "strike",
+      "grounded": "near"
+    },
+    {
+      "index": 1,
+      "sourceFrame": 67,
+      "rect": [
+        64,
+        0,
+        64,
+        64
+      ],
+      "phase": "load",
+      "grounded": "near"
+    },
+    {
+      "index": 2,
+      "sourceFrame": 68,
+      "rect": [
+        128,
+        0,
+        64,
+        64
+      ],
+      "phase": "load",
+      "grounded": "near"
+    },
+    {
+      "index": 3,
+      "sourceFrame": 69,
+      "rect": [
+        192,
+        0,
+        64,
+        64
+      ],
+      "phase": "pass",
+      "grounded": "near"
+    },
+    {
+      "index": 4,
+      "sourceFrame": 70,
+      "rect": [
+        256,
+        0,
+        64,
+        64
+      ],
+      "phase": "pass",
+      "grounded": "near"
+    },
+    {
+      "index": 5,
+      "sourceFrame": 71,
+      "rect": [
+        0,
+        64,
+        64,
+        64
+      ],
+      "phase": "push",
+      "grounded": "near"
+    },
+    {
+      "index": 6,
+      "sourceFrame": 72,
+      "rect": [
+        64,
+        64,
+        64,
+        64
+      ],
+      "phase": "toe",
+      "grounded": "near"
+    },
+    {
+      "index": 7,
+      "sourceFrame": 73,
+      "rect": [
+        128,
+        64,
+        64,
+        64
+      ],
+      "phase": "flight",
+      "grounded": null
+    },
+    {
+      "index": 8,
+      "sourceFrame": 74,
+      "rect": [
+        192,
+        64,
+        64,
+        64
+      ],
+      "phase": "flight",
+      "grounded": null
+    },
+    {
+      "index": 9,
+      "sourceFrame": 75,
+      "rect": [
+        256,
+        64,
+        64,
+        64
+      ],
+      "phase": "flight",
+      "grounded": null
+    },
+    {
+      "index": 10,
+      "sourceFrame": 76,
+      "rect": [
+        0,
+        128,
+        64,
+        64
+      ],
+      "phase": "strike",
+      "grounded": "far"
+    },
+    {
+      "index": 11,
+      "sourceFrame": 77,
+      "rect": [
+        64,
+        128,
+        64,
+        64
+      ],
+      "phase": "load",
+      "grounded": "far"
+    },
+    {
+      "index": 12,
+      "sourceFrame": 78,
+      "rect": [
+        128,
+        128,
+        64,
+        64
+      ],
+      "phase": "load",
+      "grounded": "far"
+    },
+    {
+      "index": 13,
+      "sourceFrame": 79,
+      "rect": [
+        192,
+        128,
+        64,
+        64
+      ],
+      "phase": "pass",
+      "grounded": "far"
+    },
+    {
+      "index": 14,
+      "sourceFrame": 80,
+      "rect": [
+        256,
+        128,
+        64,
+        64
+      ],
+      "phase": "pass",
+      "grounded": "far"
+    },
+    {
+      "index": 15,
+      "sourceFrame": 81,
+      "rect": [
+        0,
+        192,
+        64,
+        64
+      ],
+      "phase": "push",
+      "grounded": "far"
+    },
+    {
+      "index": 16,
+      "sourceFrame": 82,
+      "rect": [
+        64,
+        192,
+        64,
+        64
+      ],
+      "phase": "toe",
+      "grounded": "far"
+    },
+    {
+      "index": 17,
+      "sourceFrame": 83,
+      "rect": [
+        128,
+        192,
+        64,
+        64
+      ],
+      "phase": "flight",
+      "grounded": null
+    },
+    {
+      "index": 18,
+      "sourceFrame": 84,
+      "rect": [
+        192,
+        192,
+        64,
+        64
+      ],
+      "phase": "flight",
+      "grounded": null
+    },
+    {
+      "index": 19,
+      "sourceFrame": 85,
+      "rect": [
+        256,
+        192,
+        64,
+        64
+      ],
+      "phase": "flight",
+      "grounded": null
+    }
+  ]
+}

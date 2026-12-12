@@ -1,0 +1,3 @@
+Draw one finished in-game idle sprite of the blue-haired woman in image 4. Images 1–3 are gameplay crops for pixel art style and proportions only. Match their tiny sprite scale, striking silhouette, bold connected blocks of flat color and remarkably economical detail. Let her fringe cover the eyes.
+
+Keep image 4's indigo bob, dark mechanical ear fins, pale split scarf, charcoal cropped jacket, silver near arm, roomy tapered grey trousers and high-top boots. A poised, alert stance facing right in strict side view, both empty hands relaxed, both feet planted. One full body, about 42 art pixels tall including ears, centered in a 64×64 pixel cell on a uniform muted sage green background. Show the crisp nearest-neighbor enlargement of that single sprite.

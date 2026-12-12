@@ -1,0 +1,195 @@
+{
+  "name": "run",
+  "fps": 30,
+  "loop": true,
+  "pixelsPerSecond": 150,
+  "size": [
+    64,
+    64
+  ],
+  "columns": 4,
+  "rows": 4,
+  "anchor": [
+    34,
+    53
+  ],
+  "direction": "right",
+  "frames": [
+    {
+      "index": 0,
+      "rect": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "phase": "strike",
+      "grounded": "near"
+    },
+    {
+      "index": 1,
+      "rect": [
+        64,
+        0,
+        64,
+        64
+      ],
+      "phase": "load",
+      "grounded": "near"
+    },
+    {
+      "index": 2,
+      "rect": [
+        128,
+        0,
+        64,
+        64
+      ],
+      "phase": "load",
+      "grounded": "near"
+    },
+    {
+      "index": 3,
+      "rect": [
+        192,
+        0,
+        64,
+        64
+      ],
+      "phase": "push",
+      "grounded": "near"
+    },
+    {
+      "index": 4,
+      "rect": [
+        0,
+        64,
+        64,
+        64
+      ],
+      "phase": "toe",
+      "grounded": "near"
+    },
+    {
+      "index": 5,
+      "rect": [
+        64,
+        64,
+        64,
+        64
+      ],
+      "phase": "flight",
+      "grounded": null
+    },
+    {
+      "index": 6,
+      "rect": [
+        128,
+        64,
+        64,
+        64
+      ],
+      "phase": "flight",
+      "grounded": null
+    },
+    {
+      "index": 7,
+      "rect": [
+        192,
+        64,
+        64,
+        64
+      ],
+      "phase": "flight",
+      "grounded": null
+    },
+    {
+      "index": 8,
+      "rect": [
+        0,
+        128,
+        64,
+        64
+      ],
+      "phase": "strike",
+      "grounded": "far"
+    },
+    {
+      "index": 9,
+      "rect": [
+        64,
+        128,
+        64,
+        64
+      ],
+      "phase": "load",
+      "grounded": "far"
+    },
+    {
+      "index": 10,
+      "rect": [
+        128,
+        128,
+        64,
+        64
+      ],
+      "phase": "load",
+      "grounded": "far"
+    },
+    {
+      "index": 11,
+      "rect": [
+        192,
+        128,
+        64,
+        64
+      ],
+      "phase": "push",
+      "grounded": "far"
+    },
+    {
+      "index": 12,
+      "rect": [
+        0,
+        192,
+        64,
+        64
+      ],
+      "phase": "toe",
+      "grounded": "far"
+    },
+    {
+      "index": 13,
+      "rect": [
+        64,
+        192,
+        64,
+        64
+      ],
+      "phase": "flight",
+      "grounded": null
+    },
+    {
+      "index": 14,
+      "rect": [
+        128,
+        192,
+        64,
+        64
+      ],
+      "phase": "flight",
+      "grounded": null
+    },
+    {
+      "index": 15,
+      "rect": [
+        192,
+        192,
+        64,
+        64
+      ],
+      "phase": "flight",
+      "grounded": null
+    }
+  ]
+}
