@@ -1,0 +1,23 @@
+Image 1 is the LEVEL LAYOUT of a new room in our original 2D side-scrolling cyberpunk metroidvania, blocked out in flat colours. Image 2 is an existing finished room of the same game (colour-tinted): it is the STYLE AND QUALITY TARGET. The finished new room must look as if the same pixel artist painted it in the same week, with the same fineness, the same density and the same depth.
+
+FROM IMAGE 1 TAKE: the level design, exactly. Every ledge, gap, vertical drop, shaft, ladder, broken catwalk, tunnel exit, room pocket, building mass, background mass and sign stays in its place and at its size. The near-black irregular mass around the edges stays solid and dark: it is the cut-through structure that gives the room its shape. The colours of image 1 give the region's palette and the order of depth.
+
+FROM IMAGE 2 TAKE: the way it is painted.
+- Very fine pixel art: the smallest details are ONE art pixel wide, the same tiny pixel size as in image 2. Thin cables, railings, antennae, brackets, bolts, grilles, window bars, conduits, hanging wires, small notices.
+- NO OUTLINES. Nothing is drawn with a dark contour line like a cartoon or a vector icon. Forms separate only through value: dark against lighter haze, plus a thin broken rim light on upper edges.
+- Surfaces are never one flat fill: each material is modelled with four to six CLOSE shades in small irregular pixel clusters that show panels, seams, ribs, reflections, recesses and soft falloff of lamp light in steps.
+- Low-key tonal grouping: about two thirds of the picture is dark and quiet; light is concentrated in a few places and pulls the eye along the route.
+- Atmospheric perspective in clear steps: black foreground pipes and edges; dark sharp playable structures; detailed mid buildings one step lighter; an elevated line and towers lighter and simpler again; the farthest silhouettes almost dissolving in the luminous haze. Background buildings also have believable architecture: balconies, ducts, stairs, roofs, tanks, masts, lit windows.
+- Structures have real construction: trusses and brackets carry the platforms, shafts have frames and pulleys, buildings are stacked, stepped and interlocked.
+Do not copy image 2's buildings, its railcar or its objects.
+
+CONDITION: this region is inhabited and looked after. No rust streaks, rubble, moss, mud, peeling plaster or broken brick. Richness comes from construction, equipment, light and layering, not from decay.
+
+SCALE: the small dark hooded figure with the glowing yellow eye is the protagonist. Keep him exactly where he is, exactly as tall and with the same look as in image 1. Doors are about one and a half times his height.
+CAMERA: strict flat side elevation; decks, roofs, awnings and signs are seen edge-on or square-on, with no top or bottom surfaces, no vanishing point, no tilt. Walkable surfaces are perfectly horizontal.
+He is the only figure: no enemies, people, robots, drones or animals. Signs carry invented abstract glyphs and pictograms, never real letters or numbers. No HUD, no caption, no border. Pixels are crisp, on one grid, without blur or painterly smears.
+
+BACKGROUND MASSES AND SIGNS IN IMAGE 1 ARE ONLY PLACEHOLDERS of position, size and brightness. Design them completely, as richly as the background of image 2: each tower silhouette becomes a real building with its own roofline, setbacks, balconies, ladders, ducts, masts and groups of small windows in orderly rows, some lit; every plain coloured rectangle becomes a finished neon sign with a thin glowing tube frame, a dark inside and clear, bold, well drawn invented characters or a pictogram. No empty frames, no random coloured dots, no noise patterns, no flat unpainted towers anywhere.
+No stairs, no slopes, no rubble.
+
+THE ROOM:

@@ -1,0 +1,15 @@
+Image 1 is a room of our 2D side-scrolling cyberpunk metroidvania: the multi-level luxury boulevard of the upper city at dusk. Its level design is approved: keep every deck, gap, ladder, catwalk, lift tube, door, shop, billboard, planter and the dark outer mass at the same place and size; strict flat side elevation. Image 2 is another finished room of the same game. Repaint image 1 so it reaches the craft of image 2: the same fine pixel grid, the same wealth of close shades in every material, the same low-key light, the same stacking of depth planes. Take nothing of image 2's content (no tanks, no creature, no green).
+
+Image 1 is too flat and too empty in the depth. Fix:
+1. NEAR ARCHITECTURE is darker and richly modelled: polished slate-blue stone and bronze-dark metal with vertical fins, pilasters, cornices, recessed bays, inset light strips, deep reveals, reflections, joints, each surface built from five or six close shades in small pixel clusters. No blank grey wall. No dark contour lines around objects. Deck undersides show slim beams, ribs, conduits and small lamps.
+2. DEPTH between and above the buildings, in four planes, each paler and simpler than the one before:
+ plane A: elegant modern terraces and facades of glass and metal close behind the decks, with balconies, hanging gardens, lit lobbies, slender columns, glass sky bridges;
+ plane B: slim towers with setbacks, curtain walls, vertical light lines, roof gardens, landing pads, small neon signs;
+ plane C: the maglev viaduct with its white streamlined train at the same place as in image 1, its piers, and tall towers linked by sky bridges;
+ plane D: pale skyscraper silhouettes dissolving in violet-rose haze.
+ They overlap and interlock at different heights; windows sit in orderly fine rows; irregular gaps of luminous haze stay between them so that decks and ladders read clearly. Do not add anything that looks like a walkable platform in front.
+3. LIGHT: deep navy and steel-blue, quiet; the far haze is the soft light source. Shop windows glow warm with finely drawn displays; cyan leads, coral pink and violet accent. The billboards are fine scan-line holograms with a soft stepped glow on the stone around them.
+4. The metro concourse has ribbed wall panels, ticket gates, indirect light; the maintenance corridor is dark with dense conduits.
+
+This is the richest, best kept district: new, precise, expensive. Nothing old or poor: no brick, no plaster houses, no shacks, barrels, laundry, shutters, rubble, rust, mushrooms, dangling wires or sagging cables.
+The small dark hooded figure with the yellow eye is the protagonist and the only figure: same spot, same height, same look. No enemies, people, robots, animals, HUD or caption. Signs carry invented glyphs, no real letters or numbers. Crisp pixels on one grid, no blur.
